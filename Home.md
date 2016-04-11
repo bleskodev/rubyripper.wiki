@@ -4,6 +4,11 @@ Welcome to the rubyripper wiki!
 
 [AnalyzingDisc_Research.wiki](https://github.com/bleskodev/rubyripper/wiki/AnalyzingDisc_Research.wiki)
 
+[Manual.wiki](https://github.com/bleskodev/rubyripper/wiki/Manual.wiki)
+
+[Release.wiki](https://github.com/bleskodev/rubyripper/wiki/Release.wiki)
+
+[Translation.wiki](https://github.com/bleskodev/rubyripper/wiki/Translation.wiki)
 
 
 NOTE: this is the 'manual' copy (as in copy/paste - versus 'automatic' export to github) of the original wiki pages available [here](https://code.google.com/archive/p/rubyripper/wikis). No changes (apart from formatting) were done.
