@@ -1,7 +1,7 @@
-#Introduction
+# Introduction
 
-Just a reminder to myself. A release will be made when there are enough changes that make it worthwile. Normally this will be about 4 times a year.
-#Details
+Just a reminder to myself. A release will be made when there are enough changes that make it worthwhile. Normally this will be about 4 times a year.
+# Details
 
 1. Fix any outstanding crashes or code a workaround.
 1. Set the version number.
@@ -14,6 +14,6 @@ Just a reminder to myself. A release will be made when there are enough changes 
 1. Announce a release in 7-14 days.
 1. When ready, tag the release with git --tag v.0.X.X.
 
-#Usefull things
+# Usefull things
 
 git archive --format tar --prefix rubyripper-version/ master | bzip2 > rubyripper-version.tar.bz2
