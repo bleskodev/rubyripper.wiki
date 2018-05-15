@@ -1,7 +1,7 @@
-#Introduction
+# Introduction
 
 With each new release some new options appear in Rubyripper. All options are set to reasonable defaults. The aim of this wiki page is to document all options and to provide some arguments for which to choose. The config options are explained according to the tabs they're displayed. Note that for the actual ripping cdparanoia is used.
-#Secure ripping
+# Secure ripping
 
 **Cdrom device** This is the device that is passed to cdparanoia for ripping. Normally this is configured to the default cdrom device. If your device is not auto detected, please file a bug report. When you have multiple cdrom drives you can change this setting to use the other drive. Look for your OS documentation where the other drive might be located.
 
@@ -18,7 +18,7 @@ With each new release some new options appear in Rubyripper. All options are set
 **Eject cd when finished** After ripping your drive will spit out the disc. This is a nice feature, since you'll know that your rip is finished.
 
 **Only keep logfile if correction is needed** Some people thought it was usefull that a logfile should only be there when there were problems.
-#TOC analysis
+# TOC analysis
 
 **Create cuesheet** A cuesheet is especially beneficial for single file rips. It provides the information needed to burn the file exactly like the original audio disc. It also accounts for pregaps, which may be nice for multiple file ripping as well. Notice that not all burning programs support cuesheets.
 
@@ -33,7 +33,7 @@ By default the audio sectors are ripped if they are detected. This ensures makin
 **Append or preprend "pregaps" to a track (other than track 1)** This option is only relevant for multiple file ripping. When appending pregaps to a previous track you have the advantage that when you open up a file it starts playing at the right position. Prepending to current track does not have this advantage, but it does allow for cuesheets conform official specification, where appending does not. Some burning applications might not support cuesheets where the gaps are appended to previous tracks.
 
 **Pre-emphasis** Pre-emphasis is a flag that tells the better cd-player to de-emphasise the audio to correct the recording. When pre-emphasis is detected on a track, you can correct the track. This is useful if you want to listen to it from your computer. When making an exact copy is preferred instead, saving the tag in the cuesheet should be your way to go.
-#Codecs
+# Codecs
 
 **Codec selection** You can select as may codecs as you may like. This may be usefull as you use flac for archiving and mp3 for your mp3-player. Notice that tags are automatically passed to the supported codecs. If you select wav the output file of cdparanoia is just renamed to the filescheme.
 
@@ -54,7 +54,7 @@ The '% letter' part is rubyripper, the switches will depend on the specific code
 **Replace spaces with underscores in filenames** This makes sure the filenames have no spaces in them. The tags are preserved. Some *nix users seem to advocate that spaces are an evil thing in filesystems.
 
 **Downsize all capital letters in filenames** This makes sure the filenames won't have capitals in them. The tags are preserved. Some *nix users seem to advocate that capitals are an evil thing in filesystems.
-#Freedb
+# Freedb
 
 **Enable freedb metadata fetching** Get the metadata from the internet. Note that you probably need a helping utility like discid or cd-discid installed to have succes on identifying all discs. And then the disc needs to have a record in the freedb database as well.
 
@@ -65,7 +65,7 @@ The '% letter' part is rubyripper, the switches will depend on the specific code
 **Username** Your username as required in the freedb protocol. I personally don't see the relevance for freedb to have this, so it's set to anonymous by default. You can change it if you like.
 
 **Hostname** Your hostname as required in the freedb protocol.
-#Other
+# Other
 
 **Base directory** The output dir which is the basis for all output. It doesn't contain any wildcards. Together with the one of the other three schemes the output name is determined. Notice that if you select "freeze disc info" in the main window, a subdir CD## will be prepended to the file.
 
