@@ -34,7 +34,7 @@ You should install needed dependencies first, see the README file.
 ### Stable branch
 
 * All language files are in the "locale/po" dir
-* First checkout stable branche (`git checkout stable`)
+* First checkout stable branch (`git checkout stable`)
 * `./rubyripper_cli.rb` for the command line interface
 * `./rubyripper_gtk2.rb` for the graphical client.
 
